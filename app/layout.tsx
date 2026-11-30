@@ -14,8 +14,8 @@ const dmSans = localFont({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Glucometers in Nairobi | SK Medical Equipment Limited", template: "%s | SK Medical Equipment Limited" },
-  description: "Explore blood glucose meters from multiple brands. Contact SK Medical Equipment Limited at BBS Mall, Nairobi, for current models, prices, and availability.",
+  title: { default: "Medical equipment and consumables in Nairobi | SK Medical Equipment Limited", template: "%s | SK Medical Equipment Limited" },
+  description: "Explore glucometer kits and supplies for medical, laboratory and operating theatre use. Contact SK Medical Equipment Limited at BBS Mall, Nairobi, for a quotation.",
 };
 
 export const viewport: Viewport = {
@@ -30,15 +30,17 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a className="skip-link" href="#main-content">Skip to main content</a>
         <Header />
         <main id="main-content" tabIndex={-1}>{children}</main>
+        <div className="chat-dock">
+          <a className="floating-whatsapp" href={whatsappUrl} aria-label="Chat on WhatsApp">
+            <WhatsAppIcon size={23} /><span>Chat on WhatsApp</span>
+          </a>
+        </div>
         <footer className="footer-base">
           <div className="wrap footer-inner">
             <Logo footer />
             <nav className="flex flex-wrap" aria-label="Footer navigation"><NavLinks /></nav>
           </div>
         </footer>
-        <a className="floating-whatsapp" href={whatsappUrl} aria-label="Chat on WhatsApp">
-          <WhatsAppIcon size={23} /><span>Chat on WhatsApp</span>
-        </a>
       </body>
     </html>
   );

@@ -7,12 +7,15 @@ export const company = {
   directionsUrl: "https://www.google.com/maps/search/?api=1&query=BBS%20Mall%2C%20Nairobi%2C%20Kenya",
 };
 
-const enquiry = "Hello SK Medical Equipment, which glucometer brands and models are available, and what are their prices?";
-export const whatsappUrl = "https://wa.me/254722818199?text=" + encodeURIComponent(enquiry);
+export function whatsappLink(message: string) {
+  return "https://wa.me/254722818199?text=" + encodeURIComponent(message);
+}
+
+export const whatsappUrl = whatsappLink("Hello SK Medical, I’d like to enquire about your medical equipment and consumables. Could you share current prices and availability?");
 
 export const navigation = [
   { href: "/", label: "Home" },
-  { href: "/glucometers", label: "Glucometers" },
+  { href: "/products", label: "Products" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ] as const;
