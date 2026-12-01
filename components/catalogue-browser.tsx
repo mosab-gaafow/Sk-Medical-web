@@ -1,23 +1,21 @@
 "use client";
 
-import { useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Search, X } from "lucide-react";
 import { ProductCard } from "@/components/product-card";
-import type { Category } from "@/lib/catalogue";
+import { categories } from "@/lib/catalogue";
 import { catalogueHref } from "@/lib/catalogue-links";
 import { findProducts, indexCatalogue, readCatalogueFilters, type CatalogueFilters } from "@/lib/catalogue-search";
 
-export function CatalogueBrowser({ categories, initialFilters }: {
-  categories: Category[];
-  initialFilters: CatalogueFilters;
-}) {
+const index = indexCatalogue(categories);
+
+export function CatalogueBrowser({ initialFilters }: { initialFilters: CatalogueFilters }) {
   const [filters, setFilters] = useState(initialFilters);
   const currentFilters = useRef(initialFilters);
   const input = useRef<HTMLInputElement>(null);
   const searchEntry = useRef(false);
   const urlParams = useSearchParams();
-  const index = useMemo(() => indexCatalogue(categories), [categories]);
   const products = findProducts(index, filters);
   const searchTerm = filters.query.trim();
   const hasFilters = Boolean(filters.category || searchTerm);

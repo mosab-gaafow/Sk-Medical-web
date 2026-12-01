@@ -50,16 +50,16 @@ export default function HomePage() {
             <Link className="hero-location" href="/contact"><MapPin size={16} />BBS Mall, Nairobi</Link>
             <h1 className={bricolage.className} id="hero-title">Medical equipment and consumables in Nairobi</h1>
             <p className="hero-intro">From wound dressings and first aid kits to nebulisers, glucometers, and laboratory and theatre supplies, browse our catalogue and ask our BBS Mall team about availability.</p>
-            <Link className="button button-primary explore-button" href={catalogueHref()}>Browse all products<ArrowRight size={17} aria-hidden="true" /></Link>
+            <a className="button button-primary explore-button" href={catalogueHref()}>Browse all products<ArrowRight size={17} aria-hidden="true" /></a>
           </div>
           <nav className="category-directory" aria-labelledby="category-heading">
             <h2 id="category-heading">Browse by category</h2>
             <div className="featured-categories">
               {featuredCategories.map((category) => (
-                <Link key={category.slug} className="featured-category" href={catalogueHref(category.slug)} aria-label={category.name}>
+                <a key={category.slug} className="featured-category" href={catalogueHref(category.slug)} aria-label={category.name}>
                   <CataloguePhoto photo={category.products[0].photos[0]} sizes={categoryPhotoSizes} />
                   <span>{category.name}<ChevronRight size={17} aria-hidden="true" /></span>
-                </Link>
+                </a>
               ))}
             </div>
           </nav>
@@ -69,14 +69,14 @@ export default function HomePage() {
         <div className="wrap">
           <div className="featured-products-heading">
             <h2 id="featured-products-title">Featured products</h2>
-            <Link className="text-link" href={catalogueHref()}>View all products<ArrowRight size={16} aria-hidden="true" /></Link>
+            <a className="text-link" href={catalogueHref()}>View all products<ArrowRight size={16} aria-hidden="true" /></a>
           </div>
           <div className="featured-products-grid">
             {featuredProducts.map(({ slug, product }) => (
-              <Link className="featured-product" key={product.name} href={catalogueHref(slug, product.name)} aria-label={product.name}>
+              <a className="featured-product" key={product.name} href={catalogueHref(slug, product.name)} aria-label={product.name}>
                 <CataloguePhoto photo={product.photos[0]} sizes={featuredPhotoSizes} />
                 <span>{product.name}<ChevronRight size={17} aria-hidden="true" /></span>
-              </Link>
+              </a>
             ))}
           </div>
         </div>

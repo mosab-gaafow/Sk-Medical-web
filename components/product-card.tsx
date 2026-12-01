@@ -3,15 +3,19 @@ import Link from "next/link";
 import { BookOpen } from "lucide-react";
 import { WhatsAppIcon } from "./brand";
 import { CataloguePhoto } from "./catalogue-photo";
-import type { Product } from "@/lib/catalogue";
+import type { Product, ProductPhoto } from "@/lib/catalogue";
 import { productEnquiry, variantDetails } from "@/lib/catalogue-links";
 
-const photoSizes = [
-  "(max-width: 639px) calc(100vw - 74px)",
-  "(max-width: 1023px) calc(45vw - 43px)",
-  "(max-width: 1466px) calc(25.6vw - 2px)",
-  "374px",
-].join(", ");
+function photoSizes({ width, height }: ProductPhoto) {
+  // Tall photos reach the height of the 4:3 frame before they reach its width.
+  const widthFraction = Math.min(1, 0.75 * width / height).toFixed(3);
+  return [
+    `(max-width: 639px) calc((100vw - 74px) * ${widthFraction})`,
+    `(max-width: 1023px) calc((45vw - 43px) * ${widthFraction})`,
+    `(max-width: 1466px) calc((25.6vw - 2px) * ${widthFraction})`,
+    `${Math.ceil(374 * Number(widthFraction))}px`,
+  ].join(", ");
+}
 
 export const ProductCard = memo(function ProductCard({ product, category, matchedCode, leading }: {
   product: Product;
@@ -30,7 +34,7 @@ export const ProductCard = memo(function ProductCard({ product, category, matche
 
   return (
     <article className="product-card">
-      <CataloguePhoto photo={activePhoto} sizes={photoSizes} loading={leading ? "eager" : "lazy"} />
+      <CataloguePhoto photo={activePhoto} sizes={photoSizes(activePhoto)} loading={leading ? "eager" : "lazy"} />
       <div className="product-details">
         <p className="product-category">{category}</p>
         <h2>{product.name}</h2>

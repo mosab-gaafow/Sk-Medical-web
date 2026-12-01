@@ -29,7 +29,7 @@ export default async function ProductsPage({ searchParams }: PageProps<"/product
           </a>
         </div>
       </header>
-      <CatalogueBrowser categories={categories} initialFilters={filters} />
+      <CatalogueBrowser initialFilters={filters} />
     </>
   );
 }
