@@ -1,0 +1,1073 @@
+[
+  {
+    "slug": "wound-care",
+    "name": "Wound Care & Dressings",
+    "products": [
+      {
+        "name": "Silicone foam dressings",
+        "brand": "mx Health",
+        "description": "Foam wound dressings with a silicone adhesive layer and a waterproof backing.",
+        "sourcePage": 4,
+        "photos": [
+          {
+            "file": "silicone-foam-dressings.webp",
+            "alt": "mx Health silicone foam dressing box and an individually wrapped dressing.",
+            "width": 538,
+            "height": 347
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX76340",
+            "size": "7.5 × 7.5 cm",
+            "pack": "10 dressings"
+          },
+          {
+            "code": "MX76344",
+            "size": "12.5 × 12.5 cm",
+            "pack": "10 dressings"
+          }
+        ]
+      },
+      {
+        "name": "Paraffin gauze wound contact layer",
+        "brand": "mx Health",
+        "description": "Cotton gauze coated with paraffin for use as the layer placed against a wound.",
+        "sourcePage": 4,
+        "photos": [
+          {
+            "file": "paraffin-gauze-wound-contact-layer.webp",
+            "alt": "Red mx Health paraffin gauze 5 × 5 cm box beside a 10 × 10 cm pouch.",
+            "width": 543,
+            "height": 410
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX79218",
+            "size": "5 × 5 cm",
+            "pack": "20 dressings"
+          },
+          {
+            "code": "MX79219",
+            "size": "10 × 10 cm",
+            "pack": "20 dressings"
+          }
+        ]
+      },
+      {
+        "name": "Film wound dressings",
+        "brand": "mx Health",
+        "description": "Thin, waterproof film dressings supplied in individual sterile pouches.",
+        "sourcePage": 4,
+        "photos": [
+          {
+            "file": "film-wound-dressings.webp",
+            "alt": "Blue mx Health Film Only wound dressing box and a matching sterile pouch.",
+            "width": 509,
+            "height": 268
+          }
+        ],
+        "variants": [
+          {
+            "code": "D767",
+            "size": "6 × 7 cm",
+            "pack": "100 dressings"
+          },
+          {
+            "code": "D71012",
+            "size": "10 × 12 cm",
+            "pack": "40 dressings"
+          },
+          {
+            "code": "D71025",
+            "size": "10 × 25 cm",
+            "pack": "40 dressings"
+          }
+        ]
+      },
+      {
+        "name": "Sterile eye pads",
+        "brand": "mx Health",
+        "description": "Sterile adhesive pads sized to cover an eye.",
+        "sourcePage": 5,
+        "photos": [
+          {
+            "file": "sterile-eye-pads.webp",
+            "alt": "Grey mx Health adhesive eye pads box showing the white pad.",
+            "width": 348,
+            "height": 265
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX79226",
+            "size": "60 × 80 mm",
+            "pack": "50 pads"
+          }
+        ]
+      },
+      {
+        "name": "Conforming bandage",
+        "brand": "mx Health",
+        "description": "A stretch bandage that follows the shape of the area it is wrapped around.",
+        "sourcePage": 5,
+        "photos": [
+          {
+            "file": "conforming-bandage.webp",
+            "alt": "Four mx Health conforming bandages in their blue wrappers.",
+            "width": 433,
+            "height": 311
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX79230",
+            "size": "5 cm × 4 m",
+            "pack": "12 bandages"
+          },
+          {
+            "code": "MX79231",
+            "size": "7.5 cm × 4 m",
+            "pack": "12 bandages"
+          },
+          {
+            "code": "MX79232",
+            "size": "10 cm × 4 m",
+            "pack": "12 bandages"
+          },
+          {
+            "code": "MX79233",
+            "size": "15 cm × 4 m",
+            "pack": "12 bandages"
+          }
+        ]
+      },
+      {
+        "name": "Crepe bandage with clips",
+        "brand": "mx Health",
+        "description": "An elastic crepe bandage supplied with clips to hold the wrap in place.",
+        "sourcePage": 5,
+        "photos": [
+          {
+            "file": "crepe-bandage-with-clips.webp",
+            "alt": "mx Health crepe bandage rolls in red wrappers marked With Clips.",
+            "width": 526,
+            "height": 108
+          }
+        ],
+        "variants": [
+          {
+            "code": "B4050",
+            "size": "50 mm × 4.5 m",
+            "pack": "12 bandages"
+          },
+          {
+            "code": "B4075",
+            "size": "75 mm × 4.5 m",
+            "pack": "12 bandages"
+          },
+          {
+            "code": "B4100",
+            "size": "100 mm × 4.5 m",
+            "pack": "12 bandages"
+          },
+          {
+            "code": "B4150",
+            "size": "150 mm × 4.5 m",
+            "pack": "12 bandages"
+          }
+        ]
+      },
+      {
+        "name": "Fabric plasters",
+        "brand": "mx Health",
+        "description": "Flexible adhesive fabric strips for covering small cuts and scrapes.",
+        "sourcePage": 9,
+        "photos": [
+          {
+            "file": "fabric-plasters-20-pack.webp",
+            "alt": "mx Health fabric plaster box beside a single tan fabric plaster.",
+            "width": 305,
+            "height": 375
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX76108",
+            "size": "19 × 72 mm",
+            "pack": "20 plasters"
+          }
+        ]
+      },
+      {
+        "name": "Wound closure strips",
+        "brand": "VitaPlus",
+        "description": "Adhesive strips for holding wound edges together, supplied in two widths.",
+        "sourcePage": 37,
+        "photos": [
+          {
+            "file": "wound-closure-strips.webp",
+            "alt": "VitaPlus eight-strip wound closure pack beside a set of white strips.",
+            "width": 715,
+            "height": 382
+          }
+        ],
+        "variants": [
+          {
+            "code": "VP63192",
+            "size": "5 of 3 × 75 mm and 3 of 6 × 75 mm",
+            "pack": "8 strips"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "diagnostic-respiratory",
+    "name": "Diagnostic & Respiratory Devices",
+    "products": [
+      {
+        "name": "Streamline compressor nebuliser",
+        "brand": "mx Health",
+        "description": "A compressor nebuliser with an 8 mL medicine cup.",
+        "sourcePage": 10,
+        "photos": [
+          {
+            "file": "streamline-compressor-nebuliser.webp",
+            "alt": "mx Health Streamline compressor nebuliser box showing the blue and white device.",
+            "width": 490,
+            "height": 224
+          }
+        ],
+        "variants": [
+          {
+            "code": "NEB02",
+            "size": "8 mL medicine cup"
+          }
+        ]
+      },
+      {
+        "name": "Disposable ear probe covers",
+        "brand": "mx Health",
+        "description": "Single-use covers for the mx Health 2-in-1 ear and forehead thermometer, shown fitted to its ear probe.",
+        "sourcePage": 10,
+        "photos": [
+          {
+            "file": "disposable-ear-probe-covers.webp",
+            "alt": "Clear disposable cover fitted to the tip of the mx Health ear thermometer.",
+            "width": 211,
+            "height": 336
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX80109"
+          }
+        ],
+        "sourceNote": "The supplier shows the cover fitted to its compatible thermometer and lists 20 covers with the thermometer. Standalone packaging and quantity for MX80109 are not shown."
+      },
+      {
+        "name": "Hard-tip digital thermometer",
+        "brand": "mx Health",
+        "description": "A digital thermometer with a rigid tip for taking body temperature.",
+        "sourcePage": 10,
+        "photos": [
+          {
+            "file": "hard-tip-digital-thermometer.webp",
+            "alt": "mx Health hard-tip digital thermometer box beside its display shipper.",
+            "width": 378,
+            "height": 368
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX86004",
+            "pack": "12 units per display shipper"
+          }
+        ]
+      },
+      {
+        "name": "Fingertip pulse oximeter",
+        "brand": "mx Health",
+        "description": "A fingertip device that displays blood oxygen saturation and pulse rate.",
+        "sourcePage": 11,
+        "photos": [
+          {
+            "file": "fingertip-pulse-oximeter.webp",
+            "alt": "Black mx Health fingertip pulse oximeter with its branded box.",
+            "width": 691,
+            "height": 258
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX86001"
+          }
+        ]
+      },
+      {
+        "name": "Compact digital blood pressure monitor",
+        "brand": "mx Health",
+        "description": "A compact digital monitor with an inflatable upper-arm cuff.",
+        "sourcePage": 11,
+        "photos": [
+          {
+            "file": "compact-digital-blood-pressure-monitor.webp",
+            "alt": "mx Health compact digital blood pressure monitor, arm cuff and retail box.",
+            "width": 771,
+            "height": 281
+          }
+        ],
+        "variants": [
+          {
+            "code": "BP102",
+            "size": "220–420 mm cuff"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "first-aid-supports",
+    "name": "First Aid & Supports",
+    "products": [
+      {
+        "name": "Office first aid kit",
+        "brand": "minimedic",
+        "description": "An office kit with dressings, bandages, gloves and basic first aid tools in a carry bag.",
+        "sourcePage": 13,
+        "photos": [
+          {
+            "file": "office-first-aid-kit.webp",
+            "alt": "Blue minimedic office first aid bag shown from the front and back.",
+            "width": 642,
+            "height": 352
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX79501",
+            "pack": "192 items"
+          }
+        ]
+      },
+      {
+        "name": "Neck collar",
+        "brand": "mx Health",
+        "description": "A neck support collar available in five sizes by neck measurement.",
+        "sourcePage": 23,
+        "photos": [
+          {
+            "file": "neck-collar.webp",
+            "alt": "mx Health orthopaedic support box showing the blue neck collar.",
+            "width": 172,
+            "height": 344
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX75211",
+            "size": "Small (28–37.5 cm)"
+          },
+          {
+            "code": "MX75221",
+            "size": "Medium (37.5–45 cm)"
+          },
+          {
+            "code": "MX75231",
+            "size": "Large (45–54.5 cm)"
+          },
+          {
+            "code": "MX75241",
+            "size": "XL (54.5–62 cm)"
+          },
+          {
+            "code": "MX75251",
+            "size": "XXL (62–69.5 cm)"
+          }
+        ]
+      },
+      {
+        "name": "Self-adherent cohesive tape",
+        "brand": "mx Health",
+        "description": "A flexible wrap that sticks to itself and comes in four widths and four colours.",
+        "sourcePage": 17,
+        "photos": [
+          {
+            "file": "self-adherent-cohesive-tape.webp",
+            "alt": "mx Health self-adherent cohesive tape box beside a blue roll.",
+            "width": 363,
+            "height": 411
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX79241",
+            "size": "2.5 cm × 4.5 m",
+            "colour": "Beige"
+          },
+          {
+            "code": "MX79242",
+            "size": "5 cm × 4.5 m",
+            "colour": "Beige"
+          },
+          {
+            "code": "MX79243",
+            "size": "7.5 cm × 4.5 m",
+            "colour": "Beige"
+          },
+          {
+            "code": "MX79244",
+            "size": "10 cm × 4.5 m",
+            "colour": "Beige"
+          },
+          {
+            "code": "MX79245",
+            "size": "2.5 cm × 4.5 m",
+            "colour": "Black"
+          },
+          {
+            "code": "MX79246",
+            "size": "5 cm × 4.5 m",
+            "colour": "Black"
+          },
+          {
+            "code": "MX79247",
+            "size": "7.5 cm × 4.5 m",
+            "colour": "Black"
+          },
+          {
+            "code": "MX79248",
+            "size": "10 cm × 4.5 m",
+            "colour": "Black"
+          },
+          {
+            "code": "MX79249",
+            "size": "2.5 cm × 4.5 m",
+            "colour": "Red"
+          },
+          {
+            "code": "MX79250",
+            "size": "5 cm × 4.5 m",
+            "colour": "Red"
+          },
+          {
+            "code": "MX79251",
+            "size": "7.5 cm × 4.5 m",
+            "colour": "Red"
+          },
+          {
+            "code": "MX79252",
+            "size": "10 cm × 4.5 m",
+            "colour": "Red"
+          },
+          {
+            "code": "MX79256",
+            "size": "2.5 cm × 4.5 m",
+            "colour": "Blue"
+          },
+          {
+            "code": "MX79257",
+            "size": "5 cm × 4.5 m",
+            "colour": "Blue"
+          },
+          {
+            "code": "MX79258",
+            "size": "7.5 cm × 4.5 m",
+            "colour": "Blue"
+          },
+          {
+            "code": "MX79259",
+            "size": "10 cm × 4.5 m",
+            "colour": "Blue"
+          }
+        ]
+      },
+      {
+        "name": "Kinesiology tape",
+        "brand": "mx Health",
+        "description": "Stretchy adhesive tape supplied in rolls that can be cut to length.",
+        "sourcePage": 18,
+        "photos": [
+          {
+            "file": "kinesiology-tape.webp",
+            "alt": "mx Health kinesiology tape box beside a patterned blue roll.",
+            "width": 553,
+            "height": 344
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX79001",
+            "size": "5 cm × 5 m",
+            "colour": "Light blue"
+          },
+          {
+            "code": "MX79011",
+            "size": "5 cm × 5 m",
+            "colour": "Pink"
+          },
+          {
+            "code": "MX79021",
+            "size": "5 cm × 5 m",
+            "colour": "Black"
+          },
+          {
+            "code": "MX79031",
+            "size": "5 cm × 5 m",
+            "colour": "Dark blue"
+          },
+          {
+            "code": "MX79041",
+            "size": "5 cm × 5 m",
+            "colour": "Beige"
+          },
+          {
+            "code": "MX79061",
+            "size": "5 cm × 5 m",
+            "colour": "Red"
+          },
+          {
+            "code": "MX79081",
+            "size": "5 cm × 5 m",
+            "colour": "Camo"
+          },
+          {
+            "code": "MX79091",
+            "size": "5 cm × 5 m",
+            "colour": "Reflective blue"
+          },
+          {
+            "code": "MX79101",
+            "size": "5 cm × 5 m",
+            "colour": "Camo blue"
+          },
+          {
+            "code": "MX79121",
+            "size": "5 cm × 5 m",
+            "colour": "Camo multi"
+          },
+          {
+            "code": "MX79131",
+            "size": "5 cm × 5 m",
+            "colour": "Camo pink"
+          },
+          {
+            "code": "MX79132",
+            "size": "5 cm × 30 m",
+            "colour": "Red"
+          },
+          {
+            "code": "MX79133",
+            "size": "5 cm × 30 m",
+            "colour": "Beige"
+          },
+          {
+            "code": "MX79134",
+            "size": "5 cm × 30 m",
+            "colour": "Dark blue"
+          },
+          {
+            "code": "MX79135",
+            "size": "5 cm × 30 m",
+            "colour": "Light blue"
+          },
+          {
+            "code": "MX79136",
+            "size": "5 cm × 30 m",
+            "colour": "Black"
+          },
+          {
+            "code": "MX79137",
+            "size": "5 cm × 30 m",
+            "colour": "Camo"
+          }
+        ]
+      },
+      {
+        "name": "Pouch arm sling",
+        "brand": "mx Health",
+        "description": "A pouch-style sling that cradles the forearm, with adult and paediatric options.",
+        "sourcePage": 23,
+        "photos": [
+          {
+            "file": "pouch-arm-sling.webp",
+            "alt": "mx Health adult and paediatric pouch arm sling boxes.",
+            "width": 365,
+            "height": 292
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX75301",
+            "size": "Universal adult"
+          },
+          {
+            "code": "MX75311",
+            "size": "Universal paediatric"
+          }
+        ]
+      },
+      {
+        "name": "Hot/cold therapy pack",
+        "brand": "thermX",
+        "description": "A reusable pack that can be heated in a microwave or chilled in a freezer.",
+        "sourcePage": 33,
+        "photos": [
+          {
+            "file": "hot-cold-therapy-pack.webp",
+            "alt": "thermX hot and cold therapy pack box marked as one reusable pack.",
+            "width": 440,
+            "height": 490
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX79300",
+            "size": "265 × 135 mm",
+            "pack": "1 pack"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "patient-care",
+    "name": "Patient Care & Daily Living",
+    "products": [
+      {
+        "name": "Linen savers",
+        "brand": "mx Health",
+        "description": "Five-layer disposable absorbent pads for protecting bed linen.",
+        "sourcePage": 5,
+        "photos": [
+          {
+            "file": "linen-savers.webp",
+            "alt": "Front and back of the mx Health five-layer linen savers packs.",
+            "width": 475,
+            "height": 319
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX76005",
+            "size": "600 × 600 mm",
+            "pack": "10 pads"
+          }
+        ]
+      },
+      {
+        "name": "Plastic bedpan",
+        "brand": "mx Health Mobility",
+        "description": "A reusable plastic bedpan with a listed maximum load of 100 kg.",
+        "sourcePage": 28,
+        "photos": [
+          {
+            "file": "plastic-bedpan.webp",
+            "alt": "Blue plastic bedpan in three-quarter view.",
+            "width": 454,
+            "height": 335
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX79295"
+          }
+        ]
+      },
+      {
+        "name": "Air pressure mattress with pump",
+        "brand": "mx Health Mobility",
+        "description": "An inflatable mattress with an adjustable pump and a listed maximum load of 135 kg.",
+        "sourcePage": 28,
+        "photos": [
+          {
+            "file": "air-pressure-mattress-with-pump.webp",
+            "alt": "Blue inflatable air pressure mattress beside its white pump.",
+            "width": 508,
+            "height": 516
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX79307"
+          }
+        ]
+      },
+      {
+        "name": "7-day pillbox",
+        "brand": "VitaPlus",
+        "description": "A pill organiser with a labelled compartment and a clip lid for each day of the week.",
+        "sourcePage": 38,
+        "photos": [
+          {
+            "file": "7-day-pillbox.webp",
+            "alt": "VitaPlus 7-day pillbox packaging showing seven clear daily compartments.",
+            "width": 108,
+            "height": 387
+          }
+        ],
+        "variants": [
+          {
+            "code": "VP64061"
+          }
+        ]
+      },
+      {
+        "name": "Foam barrel earplugs",
+        "brand": "VitaPlus",
+        "description": "Barrel-shaped foam earplugs supplied with a storage case.",
+        "sourcePage": 40,
+        "photos": [
+          {
+            "file": "foam-barrel-earplugs.webp",
+            "alt": "VitaPlus foam barrel earplug pack showing yellow barrel-shaped plugs.",
+            "width": 216,
+            "height": 359
+          }
+        ],
+        "variants": [
+          {
+            "code": "VP66051",
+            "pack": "3 pairs"
+          }
+        ]
+      },
+      {
+        "name": "2-in-1 nasal aspirator",
+        "brand": "VitaKids",
+        "description": "A soft-tip nasal aspirator for babies and toddlers with manual and vacuum suction options.",
+        "sourcePage": 44,
+        "photos": [
+          {
+            "file": "2-in-1-nasal-aspirator.webp",
+            "alt": "VitaKids 2-in-1 nasal aspirator box beside the suction device and tube.",
+            "width": 866,
+            "height": 386
+          }
+        ],
+        "variants": [
+          {
+            "code": "VK79440"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "blood-glucose-monitoring",
+    "name": "Blood Glucose Monitoring",
+    "products": [
+      {
+        "name": "Glucometer Kits",
+        "description": "Blood glucose meters with testing accessories. Ask which items come with your chosen kit.",
+        "photos": [
+          {
+            "file": "glucometer-kit.webp",
+            "alt": "Blood glucose meter with a lancing pen, lancets, test strips and a strip vial.",
+            "width": 680,
+            "height": 680
+          }
+        ],
+        "guideHref": "/glucometers"
+      }
+    ]
+  },
+  {
+    "slug": "medical-consumables",
+    "name": "Medical Consumables",
+    "products": [
+      {
+        "name": "Medical Gloves",
+        "description": "Blue nitrile examination gloves and sterile latex surgical gloves.",
+        "photos": [
+          {
+            "file": "powder-free-nitrile-examination-gloves.webp",
+            "alt": "Blue nitrile examination gloves beside their dispenser box.",
+            "width": 1200,
+            "height": 1200,
+            "option": "Nitrile"
+          },
+          {
+            "file": "sterile-latex-surgical-gloves.webp",
+            "alt": "A pair of pale latex surgical gloves beside their sterile packet.",
+            "width": 1500,
+            "height": 1500,
+            "option": "Sterile latex"
+          }
+        ]
+      },
+      {
+        "name": "Face Masks",
+        "description": "Pleated medical face masks with elastic ear loops.",
+        "photos": [
+          {
+            "file": "earloop-face-mask.webp",
+            "alt": "Blue pleated face mask with white elastic ear loops.",
+            "width": 600,
+            "height": 600
+          }
+        ]
+      },
+      {
+        "name": "Gauze Swabs",
+        "description": "Folded gauze squares for dressing and cleaning wounds.",
+        "photos": [
+          {
+            "file": "gauze-swabs.webp",
+            "alt": "Three stacks of folded white gauze swabs.",
+            "width": 447,
+            "height": 447
+          }
+        ]
+      },
+      {
+        "name": "Medical Paper Tape",
+        "description": "Adhesive paper tape for securing dressings.",
+        "photos": [
+          {
+            "file": "medical-paper-tape.webp",
+            "alt": "Rolls of white medical paper tape, one partially unrolled, beside their box.",
+            "width": 1000,
+            "height": 691
+          }
+        ]
+      },
+      {
+        "name": "Alcohol prep pads",
+        "brand": "mx Health",
+        "description": "Individually wrapped two-ply cotton pads soaked in 70% isopropyl alcohol.",
+        "sourcePage": 5,
+        "photos": [
+          {
+            "file": "alcohol-prep-pads.webp",
+            "alt": "mx Health alcohol prep pad box with one labelled sachet.",
+            "width": 711,
+            "height": 218
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX97111",
+            "size": "60 × 30 mm",
+            "pack": "200 pads"
+          }
+        ]
+      },
+      {
+        "name": "Dressing trays",
+        "brand": "mx Health",
+        "description": "Sterile trays with supplies for changing dressings, available in standard and large sizes.",
+        "sourcePage": 6,
+        "photos": [
+          {
+            "file": "dressing-trays.webp",
+            "alt": "Sealed standard and large mx Health dressing trays.",
+            "width": 624,
+            "height": 267
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX79346",
+            "size": "Standard",
+            "pack": "16 pieces"
+          },
+          {
+            "code": "MX79347",
+            "size": "Large",
+            "pack": "23 pieces"
+          }
+        ]
+      },
+      {
+        "name": "Disposable ECG electrodes",
+        "brand": "mx Health",
+        "description": "Single-use adhesive ECG electrodes with conductive gel and a snap connector.",
+        "sourcePage": 6,
+        "photos": [
+          {
+            "file": "disposable-ecg-electrodes.webp",
+            "alt": "mx Health ECG electrode pouch beside an electrode with a metal snap.",
+            "width": 428,
+            "height": 393
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX86305",
+            "size": "42 × 36 mm",
+            "pack": "50 electrodes"
+          }
+        ]
+      },
+      {
+        "name": "Luer slip syringes",
+        "brand": "Econocare",
+        "description": "Syringes with a push-fit Luer tip in four capacities.",
+        "sourcePage": 45,
+        "photos": [
+          {
+            "file": "luer-slip-syringes.webp",
+            "alt": "Green Econocare box labelled Luer Slip Syringe 5 mL.",
+            "width": 336,
+            "height": 214
+          }
+        ],
+        "variants": [
+          {
+            "code": "ECOS03",
+            "size": "3 mL",
+            "pack": "100 syringes"
+          },
+          {
+            "code": "ECOS05",
+            "size": "5 mL",
+            "pack": "100 syringes"
+          },
+          {
+            "code": "ECOS10",
+            "size": "10 mL",
+            "pack": "100 syringes"
+          },
+          {
+            "code": "ECOS20",
+            "size": "20 mL",
+            "pack": "50 syringes"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laboratory-supplies",
+    "name": "Laboratory Supplies",
+    "products": [
+      {
+        "name": "Blood Collection Tubes",
+        "description": "Purple-capped EDTA tubes and green-capped lithium heparin tubes for vacuum blood collection.",
+        "photos": [
+          {
+            "file": "edta-blood-collection-tubes.webp",
+            "alt": "Five purple-capped vacuum blood collection tubes labelled EDTA.",
+            "width": 550,
+            "height": 550,
+            "option": "EDTA"
+          },
+          {
+            "file": "lithium-heparin-blood-collection-tubes.webp",
+            "alt": "Three green-capped blood collection tubes labelled lithium heparin.",
+            "width": 640,
+            "height": 480,
+            "option": "Lithium heparin"
+          }
+        ]
+      },
+      {
+        "name": "Specimen Containers",
+        "description": "Lidded containers for collecting laboratory samples, including stool containers.",
+        "photos": [
+          {
+            "file": "specimen-containers.webp",
+            "alt": "Clear specimen containers in several shapes with red, white and yellow lids.",
+            "width": 637,
+            "height": 482
+          }
+        ]
+      },
+      {
+        "name": "Disposable safety lancets",
+        "brand": "mx Health",
+        "description": "Single-use safety lancets for collecting a small blood sample.",
+        "sourcePage": 6,
+        "photos": [
+          {
+            "file": "disposable-safety-lancets.webp",
+            "alt": "mx Health safety lancet boxes for the 28G and 23G options.",
+            "width": 479,
+            "height": 263
+          }
+        ],
+        "variants": [
+          {
+            "code": "MX97112",
+            "size": "28G × 1.6 mm",
+            "pack": "200 lancets"
+          },
+          {
+            "code": "MX97113",
+            "size": "23G × 1.8 mm",
+            "pack": "200 lancets"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "operating-theatre-supplies",
+    "name": "Operating Theatre Supplies",
+    "products": [
+      {
+        "name": "Surgical Gowns",
+        "description": "Long-sleeved operating theatre gowns with fitted cuffs.",
+        "photos": [
+          {
+            "file": "surgical-gown.webp",
+            "alt": "Front and back views of a long blue surgical gown with white cuffs.",
+            "width": 1280,
+            "height": 1280
+          }
+        ]
+      },
+      {
+        "name": "Surgical Caps",
+        "description": "Bouffant-style caps with an elastic edge to cover the hair.",
+        "photos": [
+          {
+            "file": "surgical-caps.webp",
+            "alt": "A blue bouffant cap opened above a stack of folded caps.",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      {
+        "name": "Shoe Covers",
+        "description": "Disposable overshoes that slip over footwear for use in theatre.",
+        "photos": [
+          {
+            "file": "shoe-covers.webp",
+            "alt": "Blue shoe covers worn over footwear, showing the top and sole.",
+            "width": 300,
+            "height": 300
+          }
+        ]
+      },
+      {
+        "name": "Surgical Drape Packs",
+        "description": "Packs of folded surgical drapes for use during theatre procedures.",
+        "photos": [
+          {
+            "file": "surgical-drape-pack.webp",
+            "alt": "Blue folded surgical drapes and adhesive strips laid out together.",
+            "width": 554,
+            "height": 554
+          }
+        ]
+      },
+      {
+        "name": "Instrument Table Covers",
+        "description": "A cover that drapes over an instrument table during theatre preparation.",
+        "photos": [
+          {
+            "file": "instrument-table-cover.webp",
+            "alt": "A clear instrument table cover draped over a blue-covered surface.",
+            "width": 1080,
+            "height": 1080
+          }
+        ]
+      }
+    ]
+  }
+]

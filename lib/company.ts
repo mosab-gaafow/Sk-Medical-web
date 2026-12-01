@@ -1,17 +1,12 @@
-export const company = {
-  name: "SK Medical Equipment Limited",
-  phone: "0722 818 199",
-  phoneUrl: "tel:+254722818199",
-  email: "info@skmedel.com",
-  location: "BBS Mall, Nairobi, Kenya",
-  directionsUrl: "https://www.google.com/maps/search/?api=1&query=BBS%20Mall%2C%20Nairobi%2C%20Kenya",
-};
+import companyDetails from "./company-details.json";
+
+export const company = companyDetails;
 
 export function whatsappLink(message: string) {
-  return "https://wa.me/254722818199?text=" + encodeURIComponent(message);
+  return "https://wa.me/" + company.phoneUrl.replace("tel:+", "") + "?text=" + encodeURIComponent(message);
 }
 
-export const whatsappUrl = whatsappLink("Hello SK Medical, I’d like to enquire about your medical equipment and consumables. Could you share current prices and availability?");
+export const whatsappUrl = whatsappLink("Hello SK Medical team, I would like to ask about your medical products. Could you help me with availability and pricing?");
 
 export const navigation = [
   { href: "/", label: "Home" },

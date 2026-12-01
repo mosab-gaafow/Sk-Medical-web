@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { BookOpen } from "lucide-react";
 import { WhatsAppIcon } from "@/components/brand";
-import { glucometerKit, productEnquiry } from "@/lib/catalogue";
+import { glucometerKit } from "@/lib/catalogue";
+import { productEnquiry } from "@/lib/catalogue-links";
 
 export const metadata: Metadata = {
   title: "Glucometer buying guide",
@@ -61,7 +62,7 @@ export default function GlucometersPage() {
       <section className="guide-enquiry">
         <div className="wrap">
           <h2>Which models are available?</h2>
-          <a className="button button-primary" href={productEnquiry(glucometerKit)}><WhatsAppIcon size={18} />Ask on WhatsApp</a>
+          <a className="button button-primary" href={productEnquiry(glucometerKit)}><WhatsAppIcon size={18} />Ask about availability</a>
         </div>
       </section>
     </>

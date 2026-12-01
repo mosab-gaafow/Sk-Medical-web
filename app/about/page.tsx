@@ -5,7 +5,7 @@ import { company } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "About our Nairobi medical equipment company",
-  description: "SK Medical Equipment Limited imports glucometers, medical consumables, laboratory supplies and operating theatre supplies at BBS Mall in Nairobi, Kenya.",
+  description: "Explore SK Medical Equipment Limited’s range of wound care, first aid, diagnostic devices, patient care, and laboratory and theatre supplies in Nairobi.",
 };
 
 export default function AboutPage() {
@@ -14,14 +14,14 @@ export default function AboutPage() {
       <header className="page-masthead">
         <div className="wrap reading-copy">
           <h1>About SK Medical Equipment Limited</h1>
-          <p>We import glucometers, medical consumables, laboratory supplies and operating theatre supplies. Our team is based at BBS Mall in Nairobi, Kenya.</p>
+          <p>SK Medical Equipment Limited is based at BBS Mall in Nairobi, Kenya. Our catalogue includes wound dressings, first aid kits, orthopaedic supports, patient care equipment, glucometers, diagnostic and respiratory devices, and supplies for laboratories and operating theatres.</p>
         </div>
       </header>
       <section className="section-space">
         <div className="wrap profile-body">
           <div className="reading-copy">
-            <h2>Request a quotation</h2>
-            <p>Browse the catalogue and select “Enquire on WhatsApp” on the product you need. Include your quantity and any preferred sizes. For several items, send us your list by email or WhatsApp.</p>
+            <h2>Ask about availability</h2>
+            <p>Open the product catalogue and choose the size or option you need. Select “Ask about availability” to send an enquiry on WhatsApp, and add the quantity you need. You can also email or WhatsApp us a list of items.</p>
             <Link className="text-link" href="/products">Explore products</Link>
           </div>
           <div className="location-panel">

@@ -6,7 +6,7 @@ export function Logo({ footer = false }: { footer?: boolean }) {
   return (
     <Link className="logo-link" href="/" aria-label={company.name + " home"}>
       <Image src="/images/sk-logo.webp" alt={company.name} width={650} height={104}
-        sizes={footer ? "183px" : "(max-width: 1058px) 181px, (max-width: 1388px) 17vw, 236px"}
+        sizes={footer ? "183px" : "(max-width: 639px) 181px, (max-width: 1058px) 180px, (max-width: 1388px) 17vw, 236px"}
         loading={footer ? "lazy" : "eager"} />
     </Link>
   );

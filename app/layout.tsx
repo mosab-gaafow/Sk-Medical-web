@@ -15,7 +15,7 @@ const dmSans = localFont({
 
 export const metadata: Metadata = {
   title: { default: "Medical equipment and consumables in Nairobi | SK Medical Equipment Limited", template: "%s | SK Medical Equipment Limited" },
-  description: "Explore glucometer kits and supplies for medical, laboratory and operating theatre use. Contact SK Medical Equipment Limited at BBS Mall, Nairobi, for a quotation.",
+  description: "Browse wound care, first aid, patient care, diagnostic devices, glucometers, and laboratory and theatre supplies. Ask SK Medical Equipment Limited in Nairobi about availability.",
 };
 
 export const viewport: Viewport = {

@@ -8,9 +8,8 @@ export function CataloguePhoto({ photo, sizes, loading = "lazy" }: {
 }) {
   return (
     <div className="product-photo">
-      <Image src={`/images/${photo.file}`} alt={photo.alt}
-        width={photo.width} height={photo.height} sizes={sizes} loading={loading}
-        style={{ maxWidth: photo.width, maxHeight: photo.height }} />
+      <Image src={`/images/${photo.file}`} alt={photo.alt} fill
+        sizes={sizes} loading={loading} fetchPriority={loading === "eager" ? "high" : undefined} />
     </div>
   );
 }

@@ -1,9 +1,11 @@
 import { Plus } from "lucide-react";
 import { company } from "@/lib/company";
+import { catalogueDownload } from "@/lib/catalogue-links";
 
 const questions = [
-  ["What products does SK supply?", "We import glucometer kits, medical consumables, laboratory supplies and operating theatre supplies."],
-  ["How do I get a quotation?", "Choose a product in the catalogue and select “Enquire on WhatsApp”. Add the quantity you need, or email your full list to " + company.email + "."],
+  ["What products does SK supply?", "Our catalogue covers wound care, first aid, orthopaedic supports, patient care, diagnostic and respiratory devices, glucometers, medical consumables, and laboratory and theatre supplies."],
+  ["How do I check availability?", "Choose a product and any size or pack option, then select “Ask about availability” to open WhatsApp with the product details. Add the quantity you need, or email your list to " + company.email + "."],
+  ["Can I download the catalogue?", <>Yes. <a className="faq-download" href={catalogueDownload} download>Download the catalogue (PDF)</a> for product photos and the listed sizes, pack quantities and codes.</>],
   ["Where can I find SK in Nairobi?", "Visit us at " + company.location + ". Call " + company.phone + " to check availability before you visit."],
 ] as const;
 
